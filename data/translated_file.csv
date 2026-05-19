@@ -1,0 +1,559 @@
+Date,Location,Heat wave(O/X),Highest perceived temperature(°C),Highest temperature(°C),Average temperature(°C),Lowest temperature(°C),Average relative humidity,Heat wave alert(O/X),Heat wave impact forecast(stage),Tropical night(O/X),UV index(stage)
+2020-08-01,North Chuncheon,X,29.2,25.9,24.2,22.9,96.4,X,Watch,X,Normal
+2020-08-01,North Gangneung,X,31.1,29.4,25.8,22.7,82.9,O,Caution,X,Normal
+2020-08-01,Seoul,X,30.0,26.9,25.3,24.3,90.9,X,Watch,X,Normal
+2020-08-01,Incheon,X,28.9,25.5,24.4,23.2,93.6,X,,X,Normal
+2020-08-01,Suwon,X,31.6,29.2,26.2,24.0,91.4,X,Watch,X,Normal
+2020-08-01,Seosan,X,30.0,27.6,25.1,23.7,90.9,X,,X,Normal
+2020-08-01,Cheongju,X,32.4,31.0,26.5,23.5,82.6,X,Watch,X,Normal
+2020-08-01,Daejeon,X,32.5,30.4,25.8,23.7,92.0,X,Watch,X,High
+2020-08-01,Andong,X,32.2,31.0,26.2,23.1,83.9,O,Caution,X,High
+2020-08-01,Daegu,O,33.1,34.1,27.7,23.9,74.9,O,Caution,X,High
+2020-08-01,Jeonju,X,32.3,30.8,26.3,24.2,84.6,O,Watch,X,Normal
+2020-08-01,Ulsan,O,33.9,33.3,28.2,24.4,79.1,O,Caution,O,Normal
+2020-08-01,Changwon,O,33.2,31.8,27.2,24.0,81.3,O,Caution,O,Very high
+2020-08-01,Gwangju,X,32.6,30.0,26.3,23.0,93.5,O,Caution,X,Normal
+2020-08-01,Busan,X,31.6,30.0,26.9,24.3,81.4,O,Caution,X,Normal
+2020-08-01,Mokpo,X,31.7,29.9,27.3,25.2,84.9,O,Watch,O,High
+2020-08-01,Jeju,X,32.3,30.7,28.2,25.5,74.9,O,Caution,O,Dangerous
+2020-08-01,Sejong,X,32.6,30.5,25.2,23.0,89.5,X,Watch,X,Very high
+2020-08-02,North Chuncheon,X,30.2,26.8,24.2,23.1,97.1,X,Watch,X,Normal
+2020-08-02,North Gangneung,O,33.1,31.9,25.7,22.5,84.1,O,Caution,X,Normal
+2020-08-02,Seoul,X,29.9,26.4,24.9,23.5,96.3,X,Watch,X,Normal
+2020-08-02,Incheon,X,28.6,25.0,24.0,22.4,96.0,X,,X,Normal
+2020-08-02,Suwon,X,31.6,28.1,25.2,23.3,97.6,X,Watch,X,Normal
+2020-08-02,Seosan,X,29.7,26.6,25.4,22.5,91.8,X,,X,Normal
+2020-08-02,Cheongju,X,32.6,30.8,27.5,23.5,79.6,X,Watch,O,Normal
+2020-08-02,Daejeon,X,32.8,30.6,27.7,23.8,86.0,X,Watch,O,High
+2020-08-02,Andong,X,32.2,30.3,26.5,23.8,85.6,O,Caution,X,Normal
+2020-08-02,Daegu,O,33.8,33.4,28.6,24.6,69.6,O,Caution,O,Very high
+2020-08-02,Jeonju,O,33.6,32.0,28.0,25.6,75.8,O,Caution,O,Normal
+2020-08-02,Ulsan,O,33.3,31.9,28.3,26.0,77.9,O,Caution,O,Normal
+2020-08-02,Changwon,O,33.0,31.8,27.7,25.2,79.6,O,Warning,O,Very high
+2020-08-02,Gwangju,O,33.0,30.4,27.4,25.5,91.1,O,Caution,O,Normal
+2020-08-02,Busan,X,32.1,30.0,26.8,24.2,83.6,O,Warning,O,Normal
+2020-08-02,Mokpo,X,32.4,30.8,27.8,25.7,83.9,O,Caution,O,High
+2020-08-02,Jeju,O,34.0,34.0,29.3,26.7,72.8,O,Caution,O,Dangerous
+2020-08-02,Sejong,X,32.4,29.8,26.9,23.1,84.6,X,Watch,O,Very high
+2020-08-03,North Chuncheon,X,28.3,24.5,23.4,22.3,98.4,X,Watch,X,Normal
+2020-08-03,North Gangneung,X,29.7,28.9,25.6,22.1,75.8,O,Caution,X,Normal
+2020-08-03,Seoul,X,29.5,26.3,25.0,23.9,96.3,X,,X,Normal
+2020-08-03,Incheon,X,28.4,25.1,24.2,23.6,95.6,X,,X,Normal
+2020-08-03,Suwon,X,30.1,26.8,25.0,23.0,97.0,X,,X,Normal
+2020-08-03,Seosan,X,29.1,25.8,25.0,23.4,92.6,X,,O,Normal
+2020-08-03,Cheongju,X,31.1,28.8,26.1,23.8,83.6,X,Watch,X,Normal
+2020-08-03,Daejeon,X,32.4,30.6,27.0,25.0,86.6,X,Watch,O,High
+2020-08-03,Andong,X,31.6,30.0,26.4,23.7,79.3,O,Caution,X,High
+2020-08-03,Daegu,O,33.2,33.0,29.1,25.7,66.3,O,Caution,X,High
+2020-08-03,Jeonju,O,33.0,31.4,28.4,26.3,73.5,O,Caution,O,Normal
+2020-08-03,Ulsan,O,33.0,31.7,28.3,26.1,77.6,O,Caution,O,Normal
+2020-08-03,Changwon,O,33.2,31.4,27.9,25.9,77.4,O,Warning,X,High
+2020-08-03,Gwangju,O,33.0,30.3,27.7,25.6,90.4,O,Caution,O,Normal
+2020-08-03,Busan,X,31.7,29.3,26.9,25.2,82.1,O,Warning,O,Normal
+2020-08-03,Mokpo,X,32.8,31.1,28.0,26.0,83.6,O,Caution,O,High
+2020-08-03,Jeju,O,33.6,32.5,28.8,26.7,74.5,O,Caution,O,Very high
+2020-08-03,Sejong,X,31.2,29.1,26.2,23.2,83.9,X,Watch,X,Very high
+2020-08-04,North Chuncheon,X,32.2,29.1,24.5,22.7,98.0,X,,X,Normal
+2020-08-04,North Gangneung,X,30.1,28.8,24.8,22.2,84.9,X,Caution,X,Normal
+2020-08-04,Seoul,X,31.8,29.4,27.0,25.0,89.3,X,,O,Normal
+2020-08-04,Incheon,X,30.1,27.6,25.7,24.6,88.9,X,,X,Normal
+2020-08-04,Suwon,X,32.9,30.4,27.4,23.8,89.8,X,,O,Normal
+2020-08-04,Seosan,X,32.8,30.9,26.8,25.2,84.9,X,,X,Normal
+2020-08-04,Cheongju,O,34.0,32.5,27.6,24.2,82.6,X,,O,Normal
+2020-08-04,Daejeon,O,34.3,32.3,27.5,25.2,88.5,O,Caution,O,High
+2020-08-04,Andong,O,34.0,33.0,26.9,22.7,81.4,O,Caution,X,High
+2020-08-04,Daegu,O,34.2,34.4,29.3,24.9,66.8,O,Warning,O,High
+2020-08-04,Jeonju,O,34.3,33.4,29.1,25.4,72.5,O,Caution,O,High
+2020-08-04,Ulsan,O,33.7,32.3,28.2,25.1,79.0,O,Caution,X,Normal
+2020-08-04,Changwon,O,33.0,31.2,27.7,24.9,80.8,O,Caution,O,High
+2020-08-04,Gwangju,O,34.7,33.0,28.5,25.7,84.4,O,Caution,O,Normal
+2020-08-04,Busan,X,31.9,29.4,27.0,25.1,85.0,O,Caution,O,Normal
+2020-08-04,Mokpo,O,33.7,32.1,28.6,26.0,80.1,O,Caution,O,Very high
+2020-08-04,Jeju,O,35.5,34.9,30.2,27.1,71.9,O,Caution,O,Very high
+2020-08-04,Sejong,O,33.0,31.4,27.2,24.9,84.0,O,Caution,X,High
+2020-08-05,North Chuncheon,X,29.8,26.3,24.4,23.1,98.4,X,,X,Normal
+2020-08-05,North Gangneung,X,27.1,23.6,21.6,20.6,97.6,X,Watch,X,Normal
+2020-08-05,Seoul,X,32.0,29.1,26.5,25.5,92.1,X,,X,Normal
+2020-08-05,Incheon,X,31.3,29.3,26.6,24.6,87.1,X,,X,Normal
+2020-08-05,Suwon,X,32.3,29.1,27.0,25.2,92.6,X,,X,Normal
+2020-08-05,Seosan,O,33.4,31.9,27.7,24.8,83.1,X,,X,Normal
+2020-08-05,Cheongju,X,31.8,29.8,26.7,25.2,85.1,X,,X,Normal
+2020-08-05,Daejeon,X,32.6,29.8,26.4,25.0,95.5,O,Caution,X,High
+2020-08-05,Andong,X,32.5,31.0,26.1,22.8,88.4,O,Caution,X,High
+2020-08-05,Daegu,O,33.3,33.0,28.9,25.4,68.9,O,Warning,O,High
+2020-08-05,Jeonju,X,32.7,31.0,27.9,25.8,79.0,O,Caution,O,High
+2020-08-05,Ulsan,O,33.4,32.0,28.1,24.3,81.0,O,Caution,O,Normal
+2020-08-05,Changwon,X,32.6,30.6,27.8,25.6,81.4,O,Caution,O,High
+2020-08-05,Gwangju,O,33.9,31.2,28.2,26.1,89.9,O,Caution,X,Normal
+2020-08-05,Busan,X,31.8,29.2,26.6,25.4,91.1,O,Caution,X,Normal
+2020-08-05,Mokpo,X,32.0,31.5,28.1,24.2,82.8,O,Caution,O,High
+2020-08-05,Jeju,O,34.7,34.1,30.3,26.4,68.8,O,Caution,O,Very high
+2020-08-05,Sejong,X,32.4,30.0,26.0,24.7,92.5,O,Caution,X,High
+2020-08-06,North Chuncheon,X,30.3,27.8,24.3,21.6,94.8,X,,X,Normal
+2020-08-06,North Gangneung,X,30.2,28.2,23.2,20.9,89.6,X,,X,Normal
+2020-08-06,Seoul,X,29.1,26.0,24.1,22.9,92.8,X,,X,Normal
+2020-08-06,Incheon,X,28.9,25.3,23.2,22.2,92.1,X,,X,Normal
+2020-08-06,Suwon,X,29.4,26.2,24.3,22.8,95.5,X,,X,Normal
+2020-08-06,Seosan,X,29.2,26.9,24.0,22.2,90.9,X,,X,Normal
+2020-08-06,Cheongju,X,30.1,27.7,25.6,23.8,87.3,X,,X,Normal
+2020-08-06,Daejeon,X,30.6,27.1,25.5,23.4,95.6,X,,X,Normal
+2020-08-06,Andong,X,30.7,27.8,25.5,24.0,88.5,X,,X,Normal
+2020-08-06,Daegu,X,32.5,31.2,28.5,25.8,72.6,X,,O,Normal
+2020-08-06,Jeonju,X,31.1,28.4,26.1,24.1,88.1,X,,X,Normal
+2020-08-06,Ulsan,X,31.3,29.1,27.4,25.9,87.3,X,,X,Normal
+2020-08-06,Changwon,X,31.4,29.4,27.1,25.9,82.6,X,,O,Normal
+2020-08-06,Gwangju,X,31.4,28.1,25.5,24.8,99.0,X,,X,Normal
+2020-08-06,Busan,X,30.0,27.4,26.1,24.5,88.4,X,,X,Normal
+2020-08-06,Mokpo,X,30.8,28.3,26.6,25.6,89.0,X,,O,Normal
+2020-08-06,Jeju,O,34.2,32.7,30.2,27.9,71.1,O,Caution,O,Normal
+2020-08-06,Sejong,X,30.4,27.4,25.0,22.7,90.8,X,,X,Normal
+2020-08-07,North Chuncheon,X,29.4,27.1,23.2,20.9,94.6,X,,X,High
+2020-08-07,North Gangneung,X,30.3,27.9,24.1,20.8,83.1,X,,X,High
+2020-08-07,Seoul,X,28.8,26.1,24.3,22.6,85.3,X,,X,Normal
+2020-08-07,Incheon,X,27.6,25.3,23.7,22.0,82.8,X,,X,Normal
+2020-08-07,Suwon,X,28.5,25.9,24.2,22.4,90.8,X,,X,Normal
+2020-08-07,Seosan,X,27.2,24.4,23.0,21.7,89.9,X,,X,Normal
+2020-08-07,Cheongju,X,27.5,24.5,23.3,22.2,90.0,X,,X,Normal
+2020-08-07,Daejeon,X,27.7,24.2,23.5,23.0,96.9,X,,X,Normal
+2020-08-07,Andong,X,27.5,24.2,22.4,20.5,92.6,X,,X,Normal
+2020-08-07,Daegu,X,30.0,27.1,24.6,22.5,93.6,X,,X,Normal
+2020-08-07,Jeonju,X,28.6,25.3,23.8,22.7,96.5,X,,X,Normal
+2020-08-07,Ulsan,X,31.9,29.2,25.3,22.7,95.3,X,,X,Normal
+2020-08-07,Changwon,X,30.6,28.1,25.7,23.7,89.4,X,,X,Normal
+2020-08-07,Gwangju,X,29.8,26.0,24.5,23.2,99.0,X,,X,Normal
+2020-08-07,Busan,X,30.3,27.8,25.6,23.6,90.4,X,,X,Normal
+2020-08-07,Mokpo,X,30.1,26.5,25.9,24.3,94.5,X,,O,Normal
+2020-08-07,Jeju,O,33.2,32.7,30.6,27.8,63.9,O,Caution,O,High
+2020-08-07,Sejong,X,27.2,24.0,23.0,22.2,94.6,X,,X,Normal
+2020-08-08,North Chuncheon,X,30.5,28.9,24.3,20.7,86.0,X,,X,High
+2020-08-08,North Gangneung,X,25.3,21.9,20.9,20.3,96.8,X,,X,Normal
+2020-08-08,Seoul,X,28.9,26.1,24.2,22.7,89.5,X,,X,High
+2020-08-08,Incheon,X,28.3,25.9,24.0,23.1,88.5,X,,X,High
+2020-08-08,Suwon,X,28.5,25.0,24.0,22.7,96.0,X,,X,Normal
+2020-08-08,Seosan,X,28.8,25.5,24.2,22.7,93.9,X,,X,Normal
+2020-08-08,Cheongju,X,30.0,27.2,24.4,22.5,91.1,X,,X,Normal
+2020-08-08,Daejeon,X,28.6,25.0,23.8,22.8,97.0,X,,X,Normal
+2020-08-08,Andong,X,27.5,23.8,22.6,21.2,96.1,X,,X,Normal
+2020-08-08,Daegu,X,28.6,25.0,23.7,22.9,96.9,X,,X,Normal
+2020-08-08,Jeonju,X,29.0,25.8,24.2,23.6,95.8,X,,X,Normal
+2020-08-08,Ulsan,X,30.1,26.3,24.2,23.0,98.0,X,,X,Normal
+2020-08-08,Changwon,X,29.7,26.7,25.8,24.4,90.4,X,,O,Normal
+2020-08-08,Gwangju,X,31.0,27.1,25.0,23.0,98.8,X,,X,High
+2020-08-08,Busan,X,29.6,26.4,24.9,23.7,94.3,X,,X,High
+2020-08-08,Mokpo,X,30.4,27.8,26.5,25.2,89.0,X,,O,Normal
+2020-08-08,Jeju,O,33.5,32.7,30.9,29.7,62.3,O,Caution,O,High
+2020-08-08,Sejong,X,29.1,25.5,23.7,22.4,96.0,X,,X,Normal
+2020-08-09,North Chuncheon,X,28.4,24.7,23.2,21.6,99.0,X,,X,Normal
+2020-08-09,North Gangneung,X,29.1,27.6,22.9,20.0,90.4,X,,X,Normal
+2020-08-09,Seoul,X,29.1,25.8,24.9,23.7,95.4,X,,X,Normal
+2020-08-09,Incheon,X,28.3,25.5,24.6,23.9,93.3,X,,X,Normal
+2020-08-09,Suwon,X,30.6,27.7,25.3,24.1,96.0,X,,X,Normal
+2020-08-09,Seosan,X,29.4,26.2,25.1,24.4,91.5,X,,O,Normal
+2020-08-09,Cheongju,X,31.3,28.7,26.5,24.1,84.9,X,,O,Normal
+2020-08-09,Daejeon,X,32.5,30.1,26.2,23.8,91.5,X,,X,High
+2020-08-09,Andong,O,33.2,32.3,26.7,22.4,79.8,X,Watch,X,Normal
+2020-08-09,Daegu,O,33.4,33.4,28.3,23.9,71.6,O,Caution,O,High
+2020-08-09,Jeonju,O,33.5,32.4,27.4,23.9,79.4,X,,O,Normal
+2020-08-09,Ulsan,O,33.3,31.6,27.1,23.0,86.6,X,Watch,O,Normal
+2020-08-09,Changwon,X,32.6,30.9,27.3,25.0,81.0,X,Watch,X,Normal
+2020-08-09,Gwangju,O,33.4,31.7,27.7,24.6,88.0,X,Watch,O,Normal
+2020-08-09,Busan,X,31.1,28.5,25.8,23.9,90.0,X,Watch,X,Normal
+2020-08-09,Mokpo,X,32.2,30.7,28.0,26.0,80.5,X,Watch,O,High
+2020-08-09,Jeju,O,34.2,33.9,30.4,28.0,64.5,O,Caution,O,Very high
+2020-08-09,Sejong,X,31.1,28.9,26.5,24.0,83.4,X,,X,High
+2020-08-10,North Chuncheon,X,32.5,29.8,25.5,23.1,95.0,X,,X,Normal
+2020-08-10,North Gangneung,X,31.1,29.1,25.5,22.6,85.8,X,,X,Normal
+2020-08-10,Seoul,X,32.2,29.5,26.5,24.7,91.6,X,,X,Normal
+2020-08-10,Incheon,X,30.0,27.4,25.8,24.2,90.4,X,,X,Normal
+2020-08-10,Suwon,X,32.8,30.5,26.6,24.9,93.0,X,,X,Normal
+2020-08-10,Seosan,X,32.4,30.4,26.8,24.4,87.3,X,,X,Normal
+2020-08-10,Cheongju,X,32.6,30.5,26.4,24.8,86.6,X,,X,Normal
+2020-08-10,Daejeon,X,32.6,29.7,26.2,24.5,95.5,X,,O,Normal
+2020-08-10,Andong,X,30.3,27.2,24.9,23.5,92.1,X,Watch,X,Normal
+2020-08-10,Daegu,X,32.8,30.6,26.1,24.2,90.1,O,Caution,X,Normal
+2020-08-10,Jeonju,X,32.6,30.7,26.5,24.9,88.4,X,,X,Normal
+2020-08-10,Ulsan,X,32.0,29.2,26.7,23.9,92.3,X,Watch,X,Normal
+2020-08-10,Changwon,X,30.8,28.1,25.9,24.7,89.6,X,Watch,X,Normal
+2020-08-10,Gwangju,X,31.9,28.3,25.8,24.3,98.4,X,Watch,X,Normal
+2020-08-10,Busan,X,31.2,28.5,25.6,23.5,91.4,X,Watch,X,Normal
+2020-08-10,Mokpo,X,32.4,30.4,27.8,26.4,84.8,X,Watch,O,Normal
+2020-08-10,Jeju,O,33.5,32.3,29.4,26.6,75.0,O,Caution,O,Normal
+2020-08-10,Sejong,X,31.7,29.3,26.2,24.8,89.1,X,,X,Normal
+2020-08-11,North Chuncheon,X,30.6,27.5,24.4,22.5,96.8,O,Caution,X,Normal
+2020-08-11,North Gangneung,X,31.9,30.3,24.4,21.0,85.9,O,Warning,X,Normal
+2020-08-11,Seoul,X,30.0,27.3,24.6,22.4,92.5,X,Watch,X,Normal
+2020-08-11,Incheon,X,27.9,24.9,23.8,21.8,90.6,X,Watch,X,Normal
+2020-08-11,Suwon,X,30.7,28.3,25.4,23.5,95.0,X,Watch,X,Normal
+2020-08-11,Seosan,X,29.4,26.9,24.4,23.1,91.8,X,Watch,X,Normal
+2020-08-11,Cheongju,X,29.3,26.8,25.5,24.0,89.3,X,Watch,X,Normal
+2020-08-11,Daejeon,X,31.0,27.9,26.0,24.7,95.3,X,Watch,X,Normal
+2020-08-11,Andong,X,31.3,28.8,25.5,23.3,90.6,O,Caution,X,High
+2020-08-11,Daegu,O,33.7,33.2,27.6,24.3,81.8,O,Warning,X,High
+2020-08-11,Jeonju,X,32.9,30.6,26.7,24.9,89.8,X,Watch,O,Normal
+2020-08-11,Ulsan,O,33.9,32.5,27.5,23.8,86.1,O,Caution,X,Normal
+2020-08-11,Changwon,O,33.5,31.4,26.8,24.9,85.9,O,Caution,X,High
+2020-08-11,Gwangju,O,33.9,30.0,26.9,25.3,98.4,O,Watch,O,Normal
+2020-08-11,Busan,X,32.1,29.8,26.2,23.5,90.6,O,Caution,X,Normal
+2020-08-11,Mokpo,X,32.3,29.9,27.9,26.2,86.5,O,Watch,O,Normal
+2020-08-11,Jeju,O,35.1,33.6,30.4,27.6,70.9,O,Caution,O,High
+2020-08-11,Sejong,X,30.0,27.1,25.1,23.8,92.3,X,Watch,X,High
+2020-08-12,North Chuncheon,X,32.8,31.0,26.5,21.9,86.6,O,Caution,X,High
+2020-08-12,North Gangneung,O,33.5,32.1,27.3,21.9,74.4,O,Warning,X,Very high
+2020-08-12,Seoul,O,33.2,31.3,27.2,23.5,83.9,O,Watch,O,High
+2020-08-12,Incheon,X,31.2,29.4,26.4,23.3,82.6,X,Watch,O,High
+2020-08-12,Suwon,O,33.2,30.9,27.2,23.4,91.1,X,Watch,O,High
+2020-08-12,Seosan,X,31.8,29.0,25.9,23.5,94.1,X,Watch,O,High
+2020-08-12,Cheongju,O,33.4,31.3,27.2,24.2,88.0,O,Watch,O,High
+2020-08-12,Daejeon,O,33.2,29.6,27.3,24.8,95.1,O,Watch,O,High
+2020-08-12,Andong,X,31.9,30.0,26.2,23.6,90.5,O,Caution,X,High
+2020-08-12,Daegu,O,34.2,33.7,28.7,24.7,79.4,O,Warning,O,High
+2020-08-12,Jeonju,O,34.3,32.6,28.2,25.2,82.3,O,Caution,O,High
+2020-08-12,Ulsan,O,33.5,31.3,26.9,24.3,93.1,O,Caution,O,High
+2020-08-12,Changwon,X,32.6,29.9,27.0,25.0,88.5,O,Caution,X,High
+2020-08-12,Gwangju,O,34.3,31.2,27.6,25.6,96.4,O,Caution,O,High
+2020-08-12,Busan,X,30.9,28.2,25.9,24.6,92.9,O,Caution,X,High
+2020-08-12,Mokpo,X,32.6,31.3,28.4,26.9,83.5,O,Caution,O,High
+2020-08-12,Jeju,O,35.1,34.5,31.0,28.2,70.0,O,Caution,O,High
+2020-08-12,Sejong,O,33.2,30.2,26.7,24.1,91.8,O,Watch,X,Very high
+2020-08-13,North Chuncheon,X,32.8,30.8,26.6,23.5,92.3,O,Caution,O,High
+2020-08-13,North Gangneung,O,34.3,34.2,29.0,23.6,69.0,O,Warning,O,Very high
+2020-08-13,Seoul,X,32.5,30.3,28.0,26.3,82.4,O,Caution,O,High
+2020-08-13,Incheon,X,31.1,29.3,27.0,26.0,82.1,X,Watch,O,High
+2020-08-13,Suwon,O,34.2,32.1,28.2,25.9,87.1,X,Watch,O,High
+2020-08-13,Seosan,X,32.1,29.8,27.2,25.4,85.9,O,Watch,O,High
+2020-08-13,Cheongju,O,34.5,33.2,29.4,25.7,77.5,O,Caution,O,High
+2020-08-13,Daejeon,O,34.4,32.2,28.7,25.4,86.1,O,Caution,O,High
+2020-08-13,Andong,O,34.1,32.9,28.4,24.8,81.5,O,Caution,O,High
+2020-08-13,Daegu,O,35.0,35.4,30.3,25.8,68.1,O,Warning,O,Very high
+2020-08-13,Jeonju,O,35.0,33.7,29.1,25.3,75.3,O,Caution,O,Very high
+2020-08-13,Ulsan,O,34.6,33.8,29.3,25.3,78.5,O,Caution,O,High
+2020-08-13,Changwon,O,34.2,32.5,27.9,24.5,82.6,O,Warning,O,High
+2020-08-13,Gwangju,O,34.4,31.8,28.4,25.7,91.3,O,Caution,O,High
+2020-08-13,Busan,O,33.2,31.2,27.6,24.4,83.9,O,Caution,O,High
+2020-08-13,Mokpo,X,32.8,30.6,28.1,26.6,84.8,O,Caution,O,Very high
+2020-08-13,Jeju,O,36.2,36.1,31.3,28.2,67.6,O,Warning,O,Very high
+2020-08-13,Sejong,O,33.7,32.0,28.2,24.8,81.6,O,Caution,O,Very high
+2020-08-14,North Chuncheon,O,33.1,30.3,27.3,25.5,89.5,X,Watch,X,Normal
+2020-08-14,North Gangneung,O,33.7,33.4,30.2,28.3,63.3,O,Caution,X,High
+2020-08-14,Seoul,X,30.9,28.0,27.1,26.5,86.1,X,Caution,O,Normal
+2020-08-14,Incheon,X,29.4,26.7,25.9,25.3,87.3,X,Watch,X,Normal
+2020-08-14,Suwon,X,32.7,29.9,27.7,26.3,88.9,X,Watch,O,Very high
+2020-08-14,Seosan,X,30.9,28.2,26.4,25.5,89.0,O,Caution,O,High
+2020-08-14,Cheongju,O,34.2,32.6,29.2,26.7,76.1,O,Caution,O,High
+2020-08-14,Daejeon,O,33.8,31.2,28.5,25.7,86.9,O,Caution,O,Very high
+2020-08-14,Andong,O,34.2,33.0,28.7,25.2,76.6,O,Caution,X,High
+2020-08-14,Daegu,O,35.5,35.6,31.2,25.6,64.3,O,Warning,O,High
+2020-08-14,Jeonju,O,34.2,32.3,29.1,26.4,75.5,O,Caution,O,Very high
+2020-08-14,Ulsan,O,35.1,33.9,29.9,26.8,75.6,O,Warning,O,Very high
+2020-08-14,Changwon,O,34.1,32.4,28.7,26.3,78.4,O,Warning,O,Very high
+2020-08-14,Gwangju,O,34.9,32.7,28.9,26.5,88.4,O,Caution,O,High
+2020-08-14,Busan,X,32.4,30.2,27.9,26.2,81.6,O,Caution,X,Normal
+2020-08-14,Mokpo,O,33.8,32.3,28.7,26.2,80.4,O,Caution,O,Very high
+2020-08-14,Jeju,O,36.4,36.3,32.2,27.6,62.9,O,Warning,O,Very high
+2020-08-14,Sejong,O,33.6,31.5,28.2,26.4,79.1,O,Caution,O,Very high
+2020-08-15,North Chuncheon,X,31.4,28.0,26.1,24.5,95.8,X,Watch,X,Normal
+2020-08-15,North Gangneung,X,31.1,29.9,25.7,24.0,87.5,O,Caution,X,Normal
+2020-08-15,Seoul,X,30.6,27.0,26.1,25.0,96.0,X,Watch,O,Normal
+2020-08-15,Incheon,X,29.6,26.1,25.2,24.4,94.0,X,Watch,X,Normal
+2020-08-15,Suwon,X,32.4,29.3,26.7,25.1,95.6,X,Watch,X,Normal
+2020-08-15,Seosan,X,30.6,27.6,26.0,24.8,90.8,O,Caution,X,Normal
+2020-08-15,Cheongju,O,34.6,33.4,29.3,26.8,75.0,O,Warning,O,Normal
+2020-08-15,Daejeon,O,34.5,32.6,29.2,26.3,81.4,O,Warning,X,Very high
+2020-08-15,Andong,O,34.2,33.2,28.1,24.6,79.3,O,Caution,X,Very high
+2020-08-15,Daegu,O,35.8,36.1,31.4,27.1,60.9,O,Warning,O,Very high
+2020-08-15,Jeonju,O,34.7,33.5,29.0,26.0,74.1,O,Warning,X,Very high
+2020-08-15,Ulsan,O,35.9,35.5,30.5,26.3,73.9,O,Warning,O,Normal
+2020-08-15,Changwon,O,35.0,33.7,28.8,25.5,78.6,O,Warning,X,Very high
+2020-08-15,Gwangju,O,34.3,32.9,28.6,25.7,84.4,O,Warning,X,Normal
+2020-08-15,Busan,O,33.4,31.5,28.1,24.7,80.4,O,Warning,O,Normal
+2020-08-15,Mokpo,X,32.5,31.6,28.6,26.4,77.6,O,Caution,O,Very high
+2020-08-15,Jeju,O,36.0,36.3,31.1,27.8,65.5,O,Warning,O,Very high
+2020-08-15,Sejong,O,34.0,32.3,28.3,25.5,78.6,O,Warning,X,Very high
+2020-08-16,North Chuncheon,O,33.0,31.1,26.9,24.2,87.5,O,Caution,X,High
+2020-08-16,North Gangneung,X,31.5,30.2,28.5,26.1,68.5,O,Warning,O,High
+2020-08-16,Seoul,X,32.6,30.8,27.4,25.3,82.6,O,Caution,O,High
+2020-08-16,Incheon,X,30.7,28.6,26.2,24.8,84.3,X,Watch,O,High
+2020-08-16,Suwon,O,33.7,31.6,27.5,24.7,86.6,O,Caution,O,Very high
+2020-08-16,Seosan,X,32.7,30.5,26.9,24.6,87.1,O,Caution,X,Very high
+2020-08-16,Cheongju,O,34.5,33.7,28.8,25.5,73.5,O,Warning,O,Very high
+2020-08-16,Daejeon,O,34.7,33.3,28.7,24.9,79.4,O,Warning,O,Very high
+2020-08-16,Andong,O,33.5,32.8,27.5,23.3,79.4,O,Caution,X,Very high
+2020-08-16,Daegu,O,35.0,35.9,30.4,25.9,64.0,O,Warning,O,Very high
+2020-08-16,Jeonju,O,34.5,33.6,28.7,24.3,74.6,O,Warning,O,Very high
+2020-08-16,Ulsan,O,34.8,34.7,30.0,25.6,71.3,O,Warning,O,Very high
+2020-08-16,Changwon,O,34.8,33.8,28.4,23.6,78.9,O,Warning,X,Very high
+2020-08-16,Gwangju,O,35.1,33.0,28.3,24.3,87.1,O,Warning,O,Very high
+2020-08-16,Busan,O,33.1,31.3,28.2,25.5,78.0,O,Warning,O,High
+2020-08-16,Mokpo,O,33.2,31.6,28.5,25.6,80.9,O,Caution,O,Very high
+2020-08-16,Jeju,O,34.1,32.7,29.9,27.5,72.0,O,Warning,O,Very high
+2020-08-16,Sejong,O,33.8,32.3,27.6,23.9,77.3,O,Warning,X,Very high
+2020-08-17,North Chuncheon,X,32.5,30.6,26.7,23.8,88.1,O,Caution,X,High
+2020-08-17,North Gangneung,O,33.4,32.9,28.3,24.2,70.5,O,Warning,X,Very high
+2020-08-17,Seoul,O,33.5,32.2,28.2,26.1,77.9,O,Caution,X,Very high
+2020-08-17,Incheon,X,31.1,29.5,26.8,25.0,81.5,O,Caution,X,Very high
+2020-08-17,Suwon,O,34.1,32.8,28.1,25.1,83.4,O,Caution,X,Very high
+2020-08-17,Seosan,O,33.2,31.9,27.4,23.5,82.6,O,Caution,X,Very high
+2020-08-17,Cheongju,O,34.5,33.9,29.4,26.0,71.6,O,Warning,O,Very high
+2020-08-17,Daejeon,O,34.9,33.6,28.6,25.0,82.6,O,Warning,O,Very high
+2020-08-17,Andong,O,33.0,32.0,27.3,22.8,79.5,O,Warning,X,Very high
+2020-08-17,Daegu,O,33.9,34.2,29.6,25.3,66.5,O,Warning,X,Very high
+2020-08-17,Jeonju,O,34.0,33.8,28.3,25.1,76.1,O,Warning,O,Very high
+2020-08-17,Ulsan,O,35.0,34.4,28.3,25.0,81.1,O,Warning,X,Very high
+2020-08-17,Changwon,O,35.6,35.0,29.1,24.8,76.1,O,Warning,O,Very high
+2020-08-17,Gwangju,O,34.5,33.9,28.6,25.3,84.5,O,Warning,O,Very high
+2020-08-17,Busan,O,34.4,33.1,28.4,26.0,78.0,O,Warning,O,Very high
+2020-08-17,Mokpo,X,32.8,31.4,28.3,25.9,80.8,O,Caution,X,Very high
+2020-08-17,Jeju,O,33.8,32.3,29.4,27.0,73.6,O,Warning,O,Very high
+2020-08-17,Sejong,O,33.6,33.1,27.8,24.0,80.0,O,Warning,X,Very high
+2020-08-18,North Chuncheon,O,33.4,32.2,27.1,23.2,83.3,O,Warning,X,Very high
+2020-08-18,North Gangneung,O,34.1,33.0,28.3,23.4,70.3,O,Warning,X,Very high
+2020-08-18,Seoul,O,33.2,31.9,27.5,24.0,76.3,O,Warning,X,Very high
+2020-08-18,Incheon,X,30.2,29.2,26.1,24.0,78.8,O,Warning,X,Very high
+2020-08-18,Suwon,O,33.4,32.2,26.9,23.1,84.4,O,Warning,X,Very high
+2020-08-18,Seosan,O,33.5,32.4,27.0,23.6,80.8,O,Caution,X,Very high
+2020-08-18,Cheongju,O,34.1,33.8,29.3,25.7,71.8,O,Warning,X,Very high
+2020-08-18,Daejeon,O,34.9,33.6,29.1,25.4,80.1,O,Warning,O,Very high
+2020-08-18,Andong,O,33.8,33.5,27.5,23.3,78.5,O,Warning,X,Very high
+2020-08-18,Daegu,O,34.3,35.9,30.0,24.8,63.3,O,Severe,X,Very high
+2020-08-18,Jeonju,O,34.1,33.4,28.5,25.1,73.1,O,Warning,X,Very high
+2020-08-18,Ulsan,O,34.6,34.1,28.1,23.8,80.4,O,Warning,X,Very high
+2020-08-18,Changwon,O,35.9,35.6,29.5,25.4,74.3,O,Warning,O,Very high
+2020-08-18,Gwangju,O,34.9,34.2,28.6,25.0,82.1,O,Warning,X,Very high
+2020-08-18,Busan,O,33.6,31.6,28.7,26.1,74.4,O,Warning,O,Very high
+2020-08-18,Mokpo,X,32.5,31.5,27.5,24.7,79.6,O,Caution,X,Very high
+2020-08-18,Jeju,X,32.9,30.8,29.0,26.8,69.0,O,Warning,O,Very high
+2020-08-18,Sejong,O,33.7,33.2,27.6,23.4,80.8,O,Warning,X,Very high
+2020-08-19,North Chuncheon,X,27.1,32.6,26.4,22.2,83.8,O,Warning,X,Very high
+2020-08-19,North Gangneung,X,27.6,34.0,28.5,22.5,60.1,O,Warning,X,Very high
+2020-08-19,Seoul,X,28.4,31.4,27.1,23.6,76.8,O,Warning,O,Very high
+2020-08-19,Incheon,X,27.4,29.2,26.1,23.6,79.1,O,Warning,X,Very high
+2020-08-19,Suwon,X,28.3,32.1,26.7,22.8,84.6,O,Warning,X,Very high
+2020-08-19,Seosan,X,27.0,31.6,26.5,22.3,81.3,O,Caution,X,Very high
+2020-08-19,Cheongju,X,29.7,34.0,28.8,24.7,70.9,O,Warning,X,Very high
+2020-08-19,Daejeon,X,30.2,34.2,28.9,25.3,80.4,O,Warning,X,Very high
+2020-08-19,Andong,X,28.2,34.0,27.3,21.8,76.1,O,Warning,X,Very high
+2020-08-19,Daegu,X,29.6,36.0,30.5,24.8,59.4,O,Severe,X,Very high
+2020-08-19,Jeonju,X,28.8,33.0,27.9,23.5,72.8,O,Warning,X,Very high
+2020-08-19,Ulsan,X,29.3,34.9,29.5,23.8,72.0,O,Warning,X,Very high
+2020-08-19,Changwon,X,29.4,35.7,29.3,25.0,75.8,O,Warning,X,Very high
+2020-08-19,Gwangju,X,29.2,34.4,28.2,23.4,79.8,O,Warning,X,Very high
+2020-08-19,Busan,X,30.3,33.2,29.1,26.3,74.8,O,Warning,O,Very high
+2020-08-19,Mokpo,X,28.9,31.3,27.2,24.3,79.1,O,Warning,X,Very high
+2020-08-19,Jeju,X,29.5,31.2,28.3,26.0,74.5,O,Warning,O,Very high
+2020-08-19,Sejong,X,28.8,33.2,27.5,23.4,78.4,O,Warning,X,Very high
+2020-08-20,North Chuncheon,X,27.2,32.8,26.9,21.7,83.4,O,Warning,X,High
+2020-08-20,North Gangneung,X,28.7,28.1,24.3,21.5,83.4,X,Warning,X,High
+2020-08-20,Seoul,X,28.4,31.7,27.7,25.0,76.0,O,Warning,O,Very high
+2020-08-20,Incheon,X,28.4,29.7,26.6,24.5,78.0,O,Warning,X,Very high
+2020-08-20,Suwon,X,28.4,33.0,27.4,23.3,81.5,O,Warning,X,Very high
+2020-08-20,Seosan,X,28.2,32.6,26.7,23.4,81.3,O,Caution,X,Very high
+2020-08-20,Cheongju,X,29.3,33.9,29.0,24.7,69.5,O,Warning,O,Very high
+2020-08-20,Daejeon,X,29.6,34.6,29.1,24.8,76.5,O,Warning,O,Very high
+2020-08-20,Andong,X,28.1,34.9,27.4,21.7,73.4,O,Warning,X,Very high
+2020-08-20,Daegu,X,30.2,36.3,29.6,24.4,60.0,O,Warning,X,Very high
+2020-08-20,Jeonju,X,28.8,33.9,27.8,23.1,74.3,O,Warning,X,Very high
+2020-08-20,Ulsan,X,30.0,34.2,27.9,24.0,73.4,O,Warning,X,Very high
+2020-08-20,Changwon,X,30.2,35.8,28.9,24.9,73.5,O,Warning,X,Very high
+2020-08-20,Gwangju,X,29.5,34.0,28.2,23.8,82.0,O,Warning,X,Very high
+2020-08-20,Busan,X,30.7,33.2,29.4,26.5,66.9,O,Warning,X,Very high
+2020-08-20,Mokpo,X,28.9,31.1,27.0,24.0,84.0,O,Warning,X,Very high
+2020-08-20,Jeju,X,30.5,31.3,28.2,26.0,73.4,O,Warning,O,Very high
+2020-08-20,Sejong,X,28.2,33.3,27.9,23.2,76.5,O,Warning,X,Very high
+2020-08-21,North Chuncheon,X,29.2,26.4,24.1,21.8,89.9,X,Caution,X,Normal
+2020-08-21,North Gangneung,X,27.5,24.4,21.5,20.0,94.4,X,,X,High
+2020-08-21,Seoul,X,31.5,29.2,26.6,25.2,83.1,X,Caution,X,Normal
+2020-08-21,Incheon,X,30.8,28.7,26.1,24.3,81.6,X,Caution,X,Normal
+2020-08-21,Suwon,O,33.5,31.4,27.6,23.8,83.8,X,Caution,O,High
+2020-08-21,Seosan,O,33.4,31.6,26.7,22.6,84.3,O,Caution,X,Very high
+2020-08-21,Cheongju,O,34.4,34.2,29.2,25.0,71.3,O,Caution,O,High
+2020-08-21,Daejeon,O,34.8,33.7,29.0,25.1,79.8,O,Caution,O,Very high
+2020-08-21,Andong,O,33.5,33.0,26.7,22.6,74.9,O,Caution,X,High
+2020-08-21,Daegu,O,33.3,33.8,27.2,23.8,71.8,O,Warning,X,Very high
+2020-08-21,Jeonju,O,33.8,33.7,28.0,23.1,74.0,O,Warning,O,Very high
+2020-08-21,Ulsan,X,32.7,30.6,25.7,22.6,86.1,O,Warning,X,High
+2020-08-21,Changwon,O,33.4,32.7,26.6,22.9,78.6,O,Warning,X,Very high
+2020-08-21,Gwangju,O,33.9,33.0,27.9,24.0,85.0,O,Warning,O,Normal
+2020-08-21,Busan,X,32.4,30.7,26.7,23.6,76.4,O,Warning,X,Normal
+2020-08-21,Mokpo,X,32.8,31.4,27.3,23.8,83.0,O,Caution,O,Very high
+2020-08-21,Jeju,X,32.5,30.3,28.0,25.4,76.4,O,Caution,O,Very high
+2020-08-21,Sejong,O,34.2,33.5,27.8,23.0,78.6,O,Caution,O,Very high
+2020-08-22,North Chuncheon,X,29.5,27.1,23.0,20.8,93.0,X,Watch,X,Normal
+2020-08-22,North Gangneung,X,26.3,23.0,21.8,20.3,95.6,X,,X,Normal
+2020-08-22,Seoul,X,30.1,27.6,24.3,21.7,87.4,X,Watch,X,Normal
+2020-08-22,Incheon,X,30.7,29.0,25.2,23.4,80.1,X,Watch,X,Normal
+2020-08-22,Suwon,X,31.7,29.4,25.0,22.0,91.6,X,Watch,X,Normal
+2020-08-22,Seosan,X,31.9,30.4,26.1,22.8,84.5,O,Watch,X,Normal
+2020-08-22,Cheongju,X,31.6,30.2,26.5,24.2,78.6,O,Caution,X,Normal
+2020-08-22,Daejeon,O,33.2,31.1,25.8,23.7,91.5,O,Caution,X,Normal
+2020-08-22,Andong,X,31.3,30.5,25.9,22.6,77.5,O,Caution,X,High
+2020-08-22,Daegu,X,31.3,31.2,26.9,23.8,69.8,O,Warning,X,High
+2020-08-22,Jeonju,X,31.5,29.4,26.5,23.7,83.6,O,Warning,X,Normal
+2020-08-22,Ulsan,X,31.5,29.6,25.3,22.7,87.4,O,Caution,X,Normal
+2020-08-22,Changwon,X,32.5,31.6,26.5,23.5,75.1,O,Caution,X,High
+2020-08-22,Gwangju,X,32.3,30.1,27.2,25.2,85.9,O,Warning,X,Normal
+2020-08-22,Busan,X,32.1,30.8,27.0,24.2,73.5,O,Caution,X,Normal
+2020-08-22,Mokpo,X,31.1,29.8,27.1,25.2,79.0,O,Caution,X,High
+2020-08-22,Jeju,O,34.3,33.3,27.4,24.3,82.0,O,Caution,X,High
+2020-08-22,Sejong,X,32.1,30.5,25.6,23.2,83.8,O,Caution,X,High
+2020-08-23,North Chuncheon,X,31.2,30.1,24.1,20.3,85.5,O,Watch,X,Normal
+2020-08-23,North Gangneung,X,29.4,27.8,22.9,18.9,86.1,O,Watch,X,Very high
+2020-08-23,Seoul,X,31.0,29.9,25.3,21.5,78.4,O,Watch,X,Normal
+2020-08-23,Incheon,X,29.1,28.3,25.4,22.8,73.4,X,Watch,X,High
+2020-08-23,Suwon,X,31.7,30.4,25.7,21.7,83.1,X,Watch,X,Normal
+2020-08-23,Seosan,X,32.2,31.2,25.3,21.1,78.5,O,Caution,X,Normal
+2020-08-23,Cheongju,X,32.1,31.9,27.3,22.8,70.5,O,Caution,X,Normal
+2020-08-23,Daejeon,X,32.9,32.1,27.1,23.1,80.6,O,Caution,X,Normal
+2020-08-23,Andong,X,31.4,30.9,25.4,21.3,79.0,O,Caution,X,High
+2020-08-23,Daegu,X,32.6,33.5,28.2,24.0,66.4,O,Warning,X,Normal
+2020-08-23,Jeonju,O,33.2,32.6,27.6,23.3,72.3,O,Caution,X,Normal
+2020-08-23,Ulsan,X,32.2,30.4,26.2,22.7,83.6,O,Caution,X,Normal
+2020-08-23,Changwon,X,32.7,31.5,26.7,23.4,76.6,O,Caution,X,Normal
+2020-08-23,Gwangju,O,33.5,32.2,27.4,24.2,86.4,O,Caution,X,Very high
+2020-08-23,Busan,X,32.5,30.6,27.1,24.7,77.0,O,Caution,X,Normal
+2020-08-23,Mokpo,X,32.2,31.3,27.2,24.6,78.9,O,Caution,X,High
+2020-08-23,Jeju,O,33.0,31.2,28.3,24.8,77.8,O,Caution,O,Very high
+2020-08-23,Sejong,X,32.0,31.4,26.0,22.4,77.8,O,Caution,X,High
+2020-08-24,North Chuncheon,X,25.4,31.7,25.7,20.5,85.6,O,Caution,X,High
+2020-08-24,North Gangneung,X,24.0,29.2,25.1,19.5,81.0,O,Caution,X,Very high
+2020-08-24,Seoul,X,26.9,32.0,27.8,23.7,71.6,O,Caution,O,High
+2020-08-24,Incheon,X,27.1,29.8,27.2,24.1,69.8,O,Watch,O,High
+2020-08-24,Suwon,X,27.0,32.0,27.7,22.5,78.3,O,Caution,X,Normal
+2020-08-24,Seosan,X,26.1,31.7,26.9,21.1,76.8,O,Caution,X,Normal
+2020-08-24,Cheongju,X,28.3,33.7,28.8,23.3,68.3,O,Caution,O,High
+2020-08-24,Daejeon,X,28.5,33.2,28.5,23.1,79.4,O,Caution,X,High
+2020-08-24,Andong,X,26.5,32.1,26.7,21.6,77.9,O,Caution,X,Normal
+2020-08-24,Daegu,X,28.3,33.9,28.5,23.6,67.8,O,Warning,X,High
+2020-08-24,Jeonju,X,28.2,33.6,28.6,23.2,71.6,O,Warning,X,High
+2020-08-24,Ulsan,X,27.8,31.8,27.0,23.0,85.4,O,Caution,X,Normal
+2020-08-24,Changwon,X,27.8,32.7,27.2,23.2,78.4,O,Caution,X,High
+2020-08-24,Gwangju,X,29.5,33.6,28.3,24.0,81.1,O,Caution,X,High
+2020-08-24,Busan,X,28.1,32.0,28.0,24.8,78.0,O,Caution,O,High
+2020-08-24,Mokpo,X,28.9,33.3,28.4,24.8,76.3,O,Caution,O,Very high
+2020-08-24,Jeju,X,30.3,35.1,30.0,26.2,70.0,O,Caution,O,Very high
+2020-08-24,Sejong,X,27.2,32.7,27.4,22.3,75.8,O,Caution,X,Normal
+2020-08-25,North Chuncheon,O,34.6,34.1,28.2,23.1,82.1,O,Warning,X,Very high
+2020-08-25,North Gangneung,O,34.7,35.2,28.8,23.6,69.6,O,Warning,X,Very high
+2020-08-25,Seoul,O,34.6,34.5,29.9,26.0,69.5,O,Warning,O,High
+2020-08-25,Incheon,X,32.5,32.2,29.0,26.2,67.0,O,Caution,O,High
+2020-08-25,Suwon,O,35.5,34.9,29.7,24.6,75.1,O,Caution,O,Very high
+2020-08-25,Seosan,O,35.0,34.9,29.3,23.3,68.6,O,Caution,O,Very high
+2020-08-25,Cheongju,O,35.5,36.0,30.7,25.5,64.9,O,Caution,O,Very high
+2020-08-25,Daejeon,O,35.9,35.4,29.9,24.8,75.8,O,Warning,O,Very high
+2020-08-25,Andong,O,34.7,34.4,28.2,23.1,77.0,O,Warning,X,High
+2020-08-25,Daegu,O,35.2,36.3,29.9,23.7,65.1,O,Warning,O,Very high
+2020-08-25,Jeonju,O,35.0,34.6,30.0,24.7,66.4,O,Warning,O,Very high
+2020-08-25,Ulsan,O,35.1,33.2,28.4,23.5,82.1,O,Caution,O,Very high
+2020-08-25,Changwon,O,34.6,34.2,29.0,24.1,73.8,O,Caution,O,High
+2020-08-25,Gwangju,O,35.3,33.8,29.0,24.1,76.3,O,Caution,O,High
+2020-08-25,Busan,O,34.7,32.8,29.3,25.8,78.0,O,Caution,O,Very high
+2020-08-25,Mokpo,O,34.0,33.1,29.5,26.0,70.8,O,Caution,X,Very high
+2020-08-25,Jeju,O,34.8,33.6,29.8,27.7,76.9,O,Caution,O,Normal
+2020-08-25,Sejong,O,34.7,34.8,29.1,24.0,71.0,O,Warning,O,Very high
+2020-08-26,North Chuncheon,O,36.1,35.4,29.1,23.5,74.9,O,Caution,X,High
+2020-08-26,North Gangneung,X,29.4,26.6,24.7,22.8,91.5,O,Caution,X,Very high
+2020-08-26,Seoul,O,35.0,34.5,30.2,27.0,68.3,O,Caution,O,Normal
+2020-08-26,Incheon,O,33.8,33.9,30.0,27.0,63.1,O,Caution,X,Normal
+2020-08-26,Suwon,O,35.2,34.2,30.3,26.8,70.6,O,Caution,O,Normal
+2020-08-26,Seosan,O,34.8,34.3,28.6,25.2,73.5,O,Caution,X,Normal
+2020-08-26,Cheongju,O,34.6,34.2,29.8,27.5,69.4,O,Caution,O,Normal
+2020-08-26,Daejeon,O,35.4,33.8,29.3,25.6,78.8,O,Caution,O,Normal
+2020-08-26,Andong,O,33.3,32.5,28.0,24.7,76.1,O,Watch,X,Normal
+2020-08-26,Daegu,O,33.8,33.5,29.4,27.0,67.8,O,Watch,O,Normal
+2020-08-26,Jeonju,O,34.3,34.0,28.7,24.6,72.4,O,Watch,X,High
+2020-08-26,Ulsan,O,33.5,31.8,28.7,27.3,84.0,O,Watch,O,Normal
+2020-08-26,Changwon,O,33.7,32.2,28.4,26.1,77.8,O,Watch,X,Normal
+2020-08-26,Gwangju,X,32.9,31.0,27.6,24.3,86.0,O,Watch,O,Normal
+2020-08-26,Busan,O,33.5,31.2,28.7,27.6,79.0,O,Watch,X,High
+2020-08-26,Mokpo,X,31.3,29.4,27.0,24.4,81.9,O,Watch,O,Normal
+2020-08-26,Jeju,X,31.6,29.8,28.4,25.4,79.1,X,Watch,O,Normal
+2020-08-26,Sejong,O,34.1,33.4,28.9,25.8,70.9,O,Caution,O,Normal
+2020-08-27,North Chuncheon,O,33.3,31.7,28.1,24.6,81.3,O,Caution,X,Normal
+2020-08-27,North Gangneung,O,34.4,34.4,28.6,24.0,73.6,O,Caution,O,Normal
+2020-08-27,Seoul,X,31.1,28.6,27.1,25.6,84.6,O,Caution,O,Normal
+2020-08-27,Incheon,X,29.8,27.7,26.0,24.7,85.6,O,Watch,O,Normal
+2020-08-27,Suwon,X,32.4,30.0,27.9,25.9,84.3,O,Caution,O,Normal
+2020-08-27,Seosan,X,31.5,29.3,26.8,24.7,86.0,X,Watch,O,Normal
+2020-08-27,Cheongju,O,33.8,32.9,29.0,26.2,77.0,O,Caution,O,Normal
+2020-08-27,Daejeon,O,34.2,32.7,29.5,25.3,77.4,O,Caution,O,Normal
+2020-08-27,Andong,O,33.9,32.7,28.5,24.8,76.0,O,Caution,X,Normal
+2020-08-27,Daegu,O,33.8,33.3,28.4,25.7,74.1,O,Caution,O,Normal
+2020-08-27,Jeonju,O,34.4,33.1,29.6,25.6,71.0,O,Caution,O,Normal
+2020-08-27,Ulsan,X,32.5,30.3,27.4,25.2,90.1,O,Watch,O,Normal
+2020-08-27,Changwon,X,31.4,28.7,26.1,23.9,87.8,O,Watch,X,Normal
+2020-08-27,Gwangju,O,33.8,31.4,28.4,26.5,88.3,O,Watch,O,Normal
+2020-08-27,Busan,X,30.8,28.5,26.2,23.4,89.4,O,Watch,O,Normal
+2020-08-27,Mokpo,X,32.6,30.6,27.7,25.5,82.6,O,Watch,O,Normal
+2020-08-27,Jeju,O,33.0,30.8,28.7,27.2,81.9,O,Watch,O,High
+2020-08-27,Sejong,O,33.2,31.5,27.8,25.6,81.0,O,Caution,O,Normal
+2020-08-28,North Chuncheon,O,34.4,32.6,27.1,24.3,92.1,O,Caution,X,Normal
+2020-08-28,North Gangneung,O,33.7,32.7,27.7,24.4,80.4,O,Caution,X,Very high
+2020-08-28,Seoul,X,32.2,29.7,27.3,26.0,89.1,O,Caution,O,Normal
+2020-08-28,Incheon,X,30.9,28.7,26.6,25.5,88.0,O,Caution,O,Normal
+2020-08-28,Suwon,O,33.9,30.9,27.7,25.5,90.9,O,Caution,X,High
+2020-08-28,Seosan,O,33.4,31.8,27.5,25.1,86.1,O,Watch,X,Normal
+2020-08-28,Cheongju,O,35.7,34.9,29.0,25.0,76.4,O,Caution,O,Normal
+2020-08-28,Daejeon,O,36.0,35.0,29.3,25.1,81.0,O,Caution,O,High
+2020-08-28,Andong,O,33.5,32.2,27.5,24.7,81.8,O,Caution,X,Normal
+2020-08-28,Daegu,O,33.6,32.9,28.8,26.0,73.0,O,Warning,O,Normal
+2020-08-28,Jeonju,O,34.7,33.9,27.9,24.7,81.5,O,Caution,X,High
+2020-08-28,Ulsan,O,33.0,30.6,27.1,25.2,91.0,O,Caution,X,High
+2020-08-28,Changwon,X,32.4,30.3,26.7,24.5,86.3,O,Caution,X,Normal
+2020-08-28,Gwangju,O,34.8,33.1,28.4,25.8,86.5,O,Caution,O,High
+2020-08-28,Busan,O,33.2,31.3,26.9,25.0,86.8,O,Caution,X,Normal
+2020-08-28,Mokpo,O,33.6,32.2,28.3,26.4,80.9,O,Caution,O,Very high
+2020-08-28,Jeju,O,34.3,32.6,28.4,26.4,85.4,O,Caution,O,Very high
+2020-08-28,Sejong,O,34.6,33.5,27.8,24.2,82.1,O,Caution,X,Normal
+2020-08-29,North Chuncheon,X,32.3,29.9,26.6,24.4,92.0,O,Caution,X,High
+2020-08-29,North Gangneung,X,32.2,30.8,26.9,24.4,83.1,O,Caution,X,High
+2020-08-29,Seoul,X,31.6,29.0,26.8,25.5,90.1,O,Caution,X,High
+2020-08-29,Incheon,X,30.5,28.5,26.6,25.4,86.0,O,Caution,X,High
+2020-08-29,Suwon,X,32.2,28.9,26.4,24.9,95.9,O,Caution,X,High
+2020-08-29,Seosan,X,32.2,30.0,25.7,24.1,91.5,O,Caution,X,Normal
+2020-08-29,Cheongju,O,33.9,32.4,27.3,25.0,85.4,O,Warning,O,High
+2020-08-29,Daejeon,O,34.8,32.8,27.2,25.0,90.6,O,Warning,O,Normal
+2020-08-29,Andong,O,33.5,32.5,27.0,24.2,84.3,O,Caution,X,Normal
+2020-08-29,Daegu,O,33.7,33.9,29.8,26.3,65.4,O,Warning,O,High
+2020-08-29,Jeonju,O,33.2,31.1,27.0,24.6,84.9,O,Caution,O,Normal
+2020-08-29,Ulsan,O,34.2,32.9,28.5,24.5,80.1,O,Caution,X,High
+2020-08-29,Changwon,O,33.7,32.2,27.6,23.5,82.0,O,Caution,X,Normal
+2020-08-29,Gwangju,O,33.4,30.9,27.1,25.3,95.1,O,Warning,X,High
+2020-08-29,Busan,O,33.1,31.4,27.5,24.0,83.8,O,Caution,O,High
+2020-08-29,Mokpo,X,31.6,29.3,27.1,25.5,86.6,O,Caution,O,Normal
+2020-08-29,Jeju,O,33.4,31.3,28.4,26.3,83.3,O,Caution,O,Normal
+2020-08-29,Sejong,O,33.1,31.4,26.2,24.1,90.0,O,Warning,X,Normal
+2020-08-30,North Chuncheon,O,33.2,31.1,26.5,23.9,87.8,O,Caution,X,Normal
+2020-08-30,North Gangneung,X,28.6,24.9,23.2,21.8,96.4,X,Watch,X,Normal
+2020-08-30,Seoul,O,33.0,30.6,26.8,24.4,88.8,O,Caution,X,Normal
+2020-08-30,Incheon,X,31.4,29.0,26.1,24.6,88.9,O,Caution,X,High
+2020-08-30,Suwon,O,33.5,30.9,26.8,24.8,91.4,O,Caution,X,Normal
+2020-08-30,Seosan,O,33.2,31.5,26.1,23.6,88.0,O,Caution,X,Normal
+2020-08-30,Cheongju,O,34.3,33.2,28.1,25.6,81.5,O,Warning,O,Normal
+2020-08-30,Daejeon,O,34.1,31.8,27.9,25.6,91.6,O,Warning,X,Normal
+2020-08-30,Andong,O,33.4,32.0,26.5,24.0,83.8,O,Caution,X,Normal
+2020-08-30,Daegu,O,34.2,34.9,28.6,25.0,70.9,O,Warning,X,Normal
+2020-08-30,Jeonju,O,33.7,32.4,27.6,25.0,82.3,O,Warning,X,Normal
+2020-08-30,Ulsan,O,34.4,33.0,27.2,24.5,84.8,O,Caution,X,Normal
+2020-08-30,Changwon,O,34.9,34.0,27.4,24.3,83.4,O,Caution,X,High
+2020-08-30,Gwangju,O,34.7,33.6,28.4,24.7,85.6,O,Warning,O,High
+2020-08-30,Busan,O,34.1,33.1,28.5,25.7,77.6,O,Caution,O,Normal
+2020-08-30,Mokpo,O,33.5,31.5,27.9,25.6,83.6,O,Warning,O,Normal
+2020-08-30,Jeju,O,33.4,31.4,28.1,26.1,84.1,O,Caution,O,High
+2020-08-30,Sejong,O,34.1,32.6,27.0,24.6,87.5,O,Warning,X,High
+2020-08-31,North Chuncheon,X,30.4,28.8,25.6,23.3,79.4,O,Caution,X,Normal
+2020-08-31,North Gangneung,X,26.1,23.2,21.9,20.4,91.1,X,,X,Normal
+2020-08-31,Seoul,X,31.8,30.0,26.4,23.8,77.9,O,Caution,X,Normal
+2020-08-31,Incheon,X,31.3,30.1,26.9,24.4,70.6,O,Caution,X,Normal
+2020-08-31,Suwon,X,32.5,30.8,27.4,24.5,77.6,O,Caution,X,Normal
+2020-08-31,Seosan,O,33.6,32.3,27.0,24.2,83.9,O,Caution,X,Normal
+2020-08-31,Cheongju,X,32.9,32.2,27.8,25.2,71.5,O,Warning,X,Normal
+2020-08-31,Daejeon,O,33.3,31.1,26.7,24.2,85.0,O,Warning,X,Normal
+2020-08-31,Andong,X,29.8,28.6,24.6,20.7,77.5,X,Watch,X,Normal
+2020-08-31,Daegu,X,29.0,27.4,25.4,23.8,73.4,O,Caution,X,Normal
+2020-08-31,Jeonju,O,34.1,32.7,26.9,24.2,85.3,O,Warning,X,Normal
+2020-08-31,Ulsan,X,29.3,27.1,24.5,23.5,87.8,X,Caution,X,Normal
+2020-08-31,Changwon,X,31.0,29.4,26.4,24.4,73.8,O,Caution,X,Normal
+2020-08-31,Gwangju,O,34.6,32.0,27.2,25.5,95.3,O,Warning,X,Normal
+2020-08-31,Busan,X,31.3,29.7,26.2,24.3,74.5,O,Caution,X,Normal
+2020-08-31,Mokpo,O,33.3,31.7,27.9,25.7,84.1,O,Caution,X,Normal
+2020-08-31,Jeju,O,33.3,31.6,27.8,25.9,82.1,O,Caution,O,Normal
+2020-08-31,Sejong,X,32.4,30.9,26.7,24.3,77.8,O,Warning,X,Normal
